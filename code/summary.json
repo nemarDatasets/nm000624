@@ -1,0 +1,17 @@
+{
+  "rt_all": true,
+  "n_runs_report": 11,
+  "hours_report": 0.4023146111111111,
+  "union_hours": null,
+  "new_subjects": null,
+  "new_union_hours": null,
+  "new_file_hours": null,
+  "n_subjects": 2,
+  "n_recordings": 11,
+  "recording_types": [
+    "epoched"
+  ],
+  "dropped_work_files": [],
+  "source_draft": "work/find9/lit/rossion-fg-microwire/bids_draft",
+  "staged_by": "harness/dep1027lit_stage.py"
+}

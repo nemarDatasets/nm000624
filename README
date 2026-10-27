@@ -1,0 +1,25 @@
+# Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)
+
+Source: OSF project hnafv (licence on OSF: CC-BY 4.0), released with the paper doi:10.7554/eLife.104779 (CHRU Nancy).
+2 epilepsy patients implanted with intracerebral electrodes carrying microwires in the fusiform gyrus; fast
+periodic visual stimulation face localizer (6 Hz objects, faces every 5th image = 1.2 Hz).
+
+Preprocessing by the authors (release README): Blackrock .ns5 imported in Letswave 6, band-pass 300-6000 Hz, each
+stimulation sequence cut from 2 s after its onset to ~65 s (integer number of 1.2 Hz cycles). No other transform.
+These are spike-band voltage traces (symmetric, zero-mean), not envelopes. Units are not stated; written as uV.
+Each source run file -> one epoched run here (11 runs), sequences concatenated with New Segment markers.
+Letswave events (if any) are listed in events.tsv. The fMRI part of the release is not included.
+
+Total time 0.402 h.
+
+## Person overlap note
+The 2 participants are from the CHRU Nancy cohort; the macro-contact Nancy rows nm000403/nm000475/nm000487 may contain the same 2 patients, but identifiers are not comparable. Do not pool subject counts without checking.
+
+## Private NEMAR copy
+Private NEMAR copy of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy): https://osf.io/hnafv/. Do not publish.
+Licence / terms: CC-BY 4.0 (OSF licence).
+Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://osf.io/hnafv/).

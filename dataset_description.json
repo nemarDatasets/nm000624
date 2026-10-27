@@ -1,0 +1,42 @@
+{
+  "Name": "Face-selective single-neuron recordings in the human fusiform gyrus: microwire face localizer (Laurent et al. 2025, OSF hnafv)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Marie-Alphee Laurent",
+    "Corentin Jacques",
+    "Xiaoqian Yan",
+    "Pauline Jurczynski",
+    "Sophie Colnat-Coulbois",
+    "Louis Maillard",
+    "Steven Le Cam",
+    "Radu Ranta",
+    "Benoit R. Cottereau",
+    "Laurent Koessler",
+    "Jacques Jonas",
+    "Bruno Rossion"
+  ],
+  "HowToAcknowledge": "Cite Laurent M.-A. et al. (2025) A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex, eLife, doi:10.7554/eLife.104779, and the OSF project https://osf.io/hnafv/.",
+  "ReferencesAndLinks": [
+    "https://osf.io/hnafv/",
+    "https://doi.org/10.7554/eLife.104779",
+    "doi:10.5061/dryad.dbrv15fcn (dataset DOI given in the source dataset_description.json)"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/hnafv/"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "convert_rossion.py",
+      "Description": "find9 literature lane: Letswave .mat/.lw6 -> epoched BrainVision"
+    },
+    {
+      "Name": "dep1027lit_stage.py",
+      "Description": "Packaging of the find9 literature-lane BIDS conversion as a private NEMAR copy (README/licence text only; data files unchanged)."
+    }
+  ],
+  "Acknowledgements": "Private NEMAR copy of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy). Not to be published."
+}

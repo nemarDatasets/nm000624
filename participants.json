@@ -1,0 +1,14 @@
+{
+  "age": {
+    "Description": "age (years), as released"
+  },
+  "sex": {
+    "Description": "sex as released"
+  },
+  "handedness": {
+    "Description": "handedness as released"
+  },
+  "micro_location": {
+    "Description": "hemisphere of the microelectrode (l/r), as released"
+  }
+}

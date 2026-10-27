@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	description
+mF1	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
+mF2	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
+mF3	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
+mF4	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
+mF5	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
+mF6	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
+mF7	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
+mF8	SEEG	uV	300	6000	30000.0	microwire	good	microwire contact (Letswave label); units assumed uV (Blackrock export), not stated
