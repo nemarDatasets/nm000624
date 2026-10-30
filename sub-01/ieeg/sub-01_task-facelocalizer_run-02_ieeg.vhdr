@@ -1,1 +1,28 @@
-/annex/objects/SHA256E-s658--e9432433f7811c34c46e9f17ef6c30adb18b5a266c2592b5fd3caf792cc0e71b.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; written by find9-lit
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-01_task-facelocalizer_run-02_ieeg.eeg
+MarkerFile=sub-01_task-facelocalizer_run-02_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=8
+SamplingInterval=33.333333333333336
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Ch<n>=<Name>,<Reference>,<Resolution>,<Unit>
+Ch1=mF'1,,1,uV
+Ch2=mF'2,,1,uV
+Ch3=mF'3,,1,uV
+Ch4=mF'4,,1,uV
+Ch5=mF'5,,1,uV
+Ch6=mF'6,,1,uV
+Ch7=mF'7,,1,uV
+Ch8=mF'8,,1,uV
+
+[Comment]
+Laurent et al. 2025 (OSF hnafv) sub-01_task-facelocalizer_run-02: 2 sequences of 1974999 samples, microwire 300-6000 Hz

@@ -23,3 +23,10 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 ## Who may use the data
 Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://osf.io/hnafv/).
+
+## Review notes (Julien Gadonneix report, Oct 2026)
+
+- The source's DatasetDOI `10.5061/dryad.dbrv15fcn` does not resolve and is not this dataset's DOI; dataset_description.json now
+  says so (the OSF project hnafv and the eLife paper identify the data).
+- The 11 .vhdr headers gave `SamplingInterval=33.3333` µs, which readers turn into 30000.03 Hz; they now give 33.333333333333336 µs
+  (1e6 / 30000), matching ieeg.json (30000 Hz). Plain git text files; data unchanged.

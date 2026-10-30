@@ -21,7 +21,7 @@
   "ReferencesAndLinks": [
     "https://osf.io/hnafv/",
     "https://doi.org/10.7554/eLife.104779",
-    "doi:10.5061/dryad.dbrv15fcn (dataset DOI given in the source dataset_description.json)"
+    "doi:10.5061/dryad.dbrv15fcn (given as DatasetDOI in the source dataset_description.json; it does not resolve (Oct 2026) and is not the DOI of this OSF dataset)"
   ],
   "SourceDatasets": [
     {
