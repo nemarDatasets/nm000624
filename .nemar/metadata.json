@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Face-selective single-neuron recordings in the human fusiform gyrus: microwire face localizer (Laurent et al. 2025, OSF hnafv)",
+  "description": "Microwire recordings of single-neuron activity from the fusiform gyrus of two epilepsy patients implanted with intracerebral electrodes. Participants viewed a fast periodic visual stimulation face localizer (objects at 6 Hz with faces every fifth image, 1.2 Hz). The data are band-pass filtered spike-band voltage traces and accompany a study relating BOLD fMRI activation and deactivation to increases and decreases in single-neuron responses in human association cortex.",
+  "methods_description": "Blackrock .ns5 recordings were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, an integer number of 1.2 Hz cycles. Sequences were concatenated with New Segment markers into 11 epoched runs, sampled at 30000 Hz.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Marie-Alphee Laurent": {
       "orcid": "0000-0001-6585-7257",
@@ -39,6 +44,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "single-neuron recordings"
+    },
+    {
+      "term": "microwire electrodes"
+    },
+    {
+      "term": "fusiform gyrus"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "fast periodic visual stimulation"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7554/eLife.104779",
@@ -56,14 +86,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Face-selective single-neuron recordings in the human fusiform gyrus: microwire face localizer (Laurent et al. 2025, OSF hnafv)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "1.29 GB (23 files)"
   ],
@@ -75,32 +102,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Microwire recordings of single-neuron activity in the human fusiform gyrus from two epilepsy patients implanted with intracerebral electrodes. A fast periodic visual stimulation face localizer was used, with objects presented at 6 Hz and faces appearing every fifth image (1.2 Hz). The data are band-pass filtered spike-band voltage traces, released alongside a study relating BOLD fMRI activation and deactivation to increases and decreases in single-neuron responses in human association cortex.",
-  "methods_description": "Blackrock .ns5 recordings were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, an integer number of 1.2 Hz cycles. Sequences were concatenated within 11 epoched runs, separated by New Segment markers.",
-  "keywords": [
-    {
-      "term": "single-neuron recordings"
-    },
-    {
-      "term": "microwire"
-    },
-    {
-      "term": "intracerebral EEG"
-    },
-    {
-      "term": "fusiform gyrus"
-    },
-    {
-      "term": "face perception"
-    },
-    {
-      "term": "fast periodic visual stimulation"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    }
-  ],
-  "source_hash": "08b980c25d3d9c64b9ba23a347902fb37a6fc10f95dc0bf20cc986bd4fab06b4"
+  "source_hash": "e85aa163734636da07e3803d8ca44b8927ca367e907045df03775eb32d171794"
 }
