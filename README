@@ -30,3 +30,7 @@ Access is limited to the depositor and this dataset's NEMAR collaborators. Every
   says so (the OSF project hnafv and the eLife paper identify the data).
 - The 11 .vhdr headers gave `SamplingInterval=33.3333` µs, which readers turn into 30000.03 Hz; they now give 33.333333333333336 µs
   (1e6 / 30000), matching ieeg.json (30000 Hz). Plain git text files; data unchanged.
+
+## Ethics
+
+Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811).

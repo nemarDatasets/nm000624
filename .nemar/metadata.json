@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Face-selective single-neuron recordings in the human fusiform gyrus: microwire face localizer (Laurent et al. 2025, OSF hnafv)",
+  "title": "Face-selective single-neuron recordings in the human fusiform gyrus",
   "description": "Microwire recordings of single-neuron activity from the fusiform gyrus of two epilepsy patients implanted with intracerebral electrodes. Participants viewed a fast periodic visual stimulation face localizer (objects at 6 Hz with faces every fifth image, 1.2 Hz). The data are band-pass filtered spike-band voltage traces and accompany a study relating BOLD fMRI activation and deactivation to increases and decreases in single-neuron responses in human association cortex.",
   "methods_description": "Blackrock .ns5 recordings were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, an integer number of 1.2 Hz cycles. Sequences were concatenated with New Segment markers into 11 epoched runs, sampled at 30000 Hz.",
   "license": "CC-BY-4.0",

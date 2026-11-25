@@ -1,5 +1,5 @@
 {
-  "Name": "Face-selective single-neuron recordings in the human fusiform gyrus: microwire face localizer (Laurent et al. 2025, OSF hnafv)",
+  "Name": "Face-selective single-neuron recordings in the human fusiform gyrus",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -38,5 +38,9 @@
       "Description": "Packaging of the find9 literature-lane BIDS conversion as a private NEMAR copy (README/licence text only; data files unchanged)."
     }
   ],
-  "Acknowledgements": "Private NEMAR copy of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy). Not to be published."
+  "Acknowledgements": "Private NEMAR copy of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy). Not to be published.",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811)."
+  ]
 }

@@ -1,3 +1,6 @@
+1.0.1 2026-11-25
+  - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
+
 Unreleased (Oct 2026, review of Julien Gadonneix's 29 Oct 2026 report)
   - dataset_description.json: DatasetDOI of the source marked as not resolving.
   - .vhdr SamplingInterval 33.333333333333336 µs (was 33.3333) in 11 headers.
