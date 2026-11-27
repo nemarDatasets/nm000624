@@ -15,13 +15,12 @@ Total time 0.402 h.
 ## Person overlap note
 The 2 participants are from the CHRU Nancy cohort; the macro-contact Nancy rows nm000403/nm000475/nm000487 may contain the same 2 patients, but identifiers are not comparable. Do not pool subject counts without checking.
 
-## Private NEMAR copy
-Private NEMAR copy of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy): https://osf.io/hnafv/. Do not publish.
+## Source and provenance
+NEMAR BIDS release of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy): https://osf.io/hnafv/.
 Licence / terms: CC-BY 4.0 (OSF licence).
 Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
 
 ## Who may use the data
-Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://osf.io/hnafv/).
 
 ## Review notes (Julien Gadonneix report, Oct 2026)
