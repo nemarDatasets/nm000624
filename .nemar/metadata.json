@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Face-selective single-neuron recordings in the human fusiform gyrus",
-  "description": "Single-neuron microwire recordings from the human fusiform gyrus in two epilepsy patients implanted with intracerebral electrodes. A fast periodic visual stimulation face localizer was used (objects at 6 Hz, faces every fifth image at 1.2 Hz). The data are band-pass filtered spike-band voltage traces, released with a study relating BOLD fMRI responses to single-neuron responses in human association cortex.",
-  "methods_description": "Microwire signals were recorded with a Blackrock system (.ns5) at 30000 Hz in epilepsy patients implanted with intracerebral electrodes. Recordings were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, covering an integer number of 1.2 Hz cycles. The 11 runs were converted to epoched BrainVision files with sequences concatenated by New Segment markers.",
+  "title": "Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)",
+  "description": "Microwire recordings from the fusiform gyrus of two epilepsy patients implanted with intracerebral electrodes, collected during a fast periodic visual stimulation face localizer. Objects were presented at 6 Hz with faces appearing every fifth image (1.2 Hz). The data accompany a study relating BOLD fMRI activation and deactivation to increases and decreases in single-neuron responses in human association cortex.",
+  "methods_description": "Blackrock .ns5 recordings were imported into Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, an integer number of 1.2 Hz cycles. Sequences were concatenated within 11 epoched runs with New Segment markers. The data are spike-band voltage traces.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,13 +46,10 @@
   },
   "keywords": [
     {
-      "term": "single-neuron recordings"
+      "term": "intracerebral recording"
     },
     {
       "term": "microwire"
-    },
-    {
-      "term": "intracranial EEG"
     },
     {
       "term": "fusiform gyrus"
@@ -64,9 +61,7 @@
       "term": "fast periodic visual stimulation"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "epilepsy"
     }
   ],
   "related_identifiers": [
@@ -104,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "82a3a94bd15e9a597c03d3f1498b005fa274e5e323c279f2fc3663565ee9f5e1"
+  "source_hash": "57001b4581d1c63b03273b3fd7d83da215e87af227402b4ac7cbe79f52b773c3"
 }
