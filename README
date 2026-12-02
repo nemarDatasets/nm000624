@@ -15,6 +15,11 @@ Total time 0.402 h.
 ## Person overlap note
 The 2 participants are from the CHRU Nancy cohort; the macro-contact Nancy rows nm000403/nm000475/nm000487 may contain the same 2 patients, but identifiers are not comparable. Do not pool subject counts without checking.
 
+
+## Citation and contact
+
+Marie-Alphee Laurent, Corentin Jacques, Xiaoqian Yan, Pauline Jurczynski, Sophie Colnat-Coulbois, Louis Maillard, Steven Le Cam, Radu Ranta, Benoit R. Cottereau, Laurent Koessler, Jacques Jonas, Bruno Rossion. "Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)". https://osf.io/hnafv/. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and provenance
 NEMAR BIDS release of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy): https://osf.io/hnafv/.
 Licence / terms: CC-BY 4.0 (OSF licence).
@@ -33,3 +38,12 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 ## Ethics
 
 Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811)..
+
+## At a glance
+
+- 2 participant(s); task(s): facelocalizer (conversion is signal-identical; details in Conversion below).
