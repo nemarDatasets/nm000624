@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""find9 lit lane: Laurent, Jacques, ..., Jonas & Rossion 2025 eLife 104779 (OSF hnafv) microwire face-localizer recordings
--> private BIDS-iEEG draft. Run INSIDE a Voyager Job (downloads the 11 public run files first). NO upload.
+"""Public OSF hnafv microwire face-localizer recordings from the 2025 eLife release
+-> BIDS-iEEG draft. Downloads the public run files first. NO upload.
 
 Source: per participant sub-0X/ieeg/sub-0X_task-facelocalizer_run-0Y_ieeg.{mat,lw6} (Letswave 6). README: microwire
 contacts (Blackrock .ns5), band-pass 300-6000 Hz, each stimulation sequence segmented from 2 s after onset to ~65 s
@@ -12,8 +12,8 @@ import numpy as np, h5py, scipy.io as sio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bv import wtsv, wjson, write_brainvision, signal_test
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
-D = f"{R}/work/find9/lit/rossion-fg-microwire"
+R = "<PATH_TO_DATA>"
+D = f"{R}/scratch/rossion-fg-microwire"
 F = f"{D}/files"; OUT = f"{D}/bids_draft"; TASK = "facelocalizer"
 
 
@@ -21,7 +21,7 @@ def osf_list(node):
     out = []
     def walk(u, pre=""):
         while u:
-            j = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "find9-lit"}), timeout=60))
+            j = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "BIDS-iEEG converter"}), timeout=60))
             for it in j["data"]:
                 a = it["attributes"]
                 if a["kind"] == "folder":
@@ -39,7 +39,7 @@ def fetch(u, p, size):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     for i in range(5):
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "find9-lit"}), timeout=300) as r, open(p + ".part", "wb") as f:
+            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "BIDS-iEEG converter"}), timeout=300) as r, open(p + ".part", "wb") as f:
                 shutil.copyfileobj(r, f, 8 << 20)
             os.replace(p + ".part", p)
             if os.path.getsize(p) == size: return
@@ -79,7 +79,7 @@ def main():
         d = f"{OUT}/{sub}/ieeg"; os.makedirs(d, exist_ok=True)
         names = [l.replace(" ", "") or f"ch{i + 1}" for i, l in enumerate(h["labels"])]
         back = write_brainvision(d, base + "_ieeg", data, fs, names, nt, nep, unit="uV",
-                                 comment=f"Laurent et al. 2025 (OSF hnafv) {base}: {nep} sequences of {nt} samples, microwire 300-6000 Hz", tool="find9-lit")
+                                 comment=f"OSF project hnafv: epoched microwire trace (300-6000 Hz), {nep} sequences of {nt} samples", tool="bids-brainvision")
         rt = float(np.max(np.abs(back - data.astype(np.float32))))
         del back
         wtsv(f"{d}/{base}_channels.tsv", ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "group", "status", "description"],
@@ -114,13 +114,13 @@ def main():
     wjson(f"{OUT}/participants.json", {"age": {"Description": "age (years), as released"}, "sex": {"Description": "sex as released"},
           "handedness": {"Description": "handedness as released"}, "micro_location": {"Description": "hemisphere of the microelectrode (l/r), as released"}})
     wjson(f"{OUT}/dataset_description.json", {
-        "Name": "Face-selective single-neuron recordings in the human fusiform gyrus: microwire face localizer (Laurent et al. 2025, OSF hnafv)",
+        "Name": "Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)",
         "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-4.0",
         "Authors": ["Marie-Alphee Laurent", "Corentin Jacques", "Xiaoqian Yan", "Pauline Jurczynski", "Sophie Colnat-Coulbois", "Louis Maillard", "Steven Le Cam", "Radu Ranta", "Benoit R. Cottereau", "Laurent Koessler", "Jacques Jonas", "Bruno Rossion"],
         "HowToAcknowledge": "Cite Laurent M.-A. et al. (2025) A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex, eLife, doi:10.7554/eLife.104779, and the OSF project https://osf.io/hnafv/.",
-        "ReferencesAndLinks": ["https://osf.io/hnafv/", "https://doi.org/10.7554/eLife.104779", "doi:10.5061/dryad.dbrv15fcn (dataset DOI given in the source dataset_description.json)"],
-        "SourceDatasets": [{"URL": "https://osf.io/hnafv/"}],
-        "GeneratedBy": [{"Name": "convert_rossion.py", "Description": "find9 literature lane: Letswave .mat/.lw6 -> epoched BrainVision"}]})
+        "ReferencesAndLinks": ["https://osf.io/hnafv/", "https://doi.org/10.7554/eLife.104779"],
+        "SourceDatasets": [{"URL": "https://osf.io/hnafv/", "Version": "current"}],
+        "GeneratedBy": [{"Name": "convert_rossion.py", "Description": "Letswave .mat/.lw6 to epoched BrainVision conversion"}]})
     file_h = sum(r["file_s"] for r in rep["runs"]) / 3600
     open(f"{OUT}/README", "w").write(f"""# Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)
 

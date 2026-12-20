@@ -1,4 +1,4 @@
-"""Shared helpers for the unlock400 converters: TSV/JSON writers, BrainVision float32 writer, restricted unpickler,
+"""Shared helpers for the BrainVision converters: TSV/JSON writers, BrainVision float32 writer, restricted unpickler,
 envelope (signal) test. No network, no uploads."""
 import csv, io, json, os, pickle, pickletools
 import numpy as np
@@ -26,7 +26,7 @@ def wjson(p, o):
         f.write("\n")
 
 
-def write_brainvision(d, base, x, sfreq, ch_names, ep_len, n_ep, unit="n/a", comment="", tool="unlock400"):
+def write_brainvision(d, base, x, sfreq, ch_names, ep_len, n_ep, unit="n/a", comment="", tool="bids-brainvision"):
     """x: (n_ch, n_times) -> multiplexed IEEE float32 LE; New Segment marker at each epoch start (epoch i at i*ep_len)."""
     x32 = np.ascontiguousarray(x.T.astype("<f4"))
     x32.tofile(os.path.join(d, base + ".eeg"))

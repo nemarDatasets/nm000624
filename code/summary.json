@@ -12,6 +12,6 @@
     "epoched"
   ],
   "dropped_work_files": [],
-  "source_draft": "work/find9/lit/rossion-fg-microwire/bids_draft",
-  "staged_by": "harness/dep1027lit_stage.py"
+  "source_draft": "<PATH_TO_DATA>/scratch/bids_draft",
+  "staged_by": "standard BIDS release staging"
 }

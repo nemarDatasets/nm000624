@@ -1,5 +1,5 @@
 Brain Vision Data Exchange Header File Version 1.0
-; written by find9-lit
+; BIDS-iEEG BrainVision header
 
 [Common Infos]
 Codepage=UTF-8
@@ -25,4 +25,4 @@ Ch7=mF'7,,1,uV
 Ch8=mF'8,,1,uV
 
 [Comment]
-Laurent et al. 2025 (OSF hnafv) sub-01_task-facelocalizer_run-04: 2 sequences of 1974999 samples, microwire 300-6000 Hz
+OSF project hnafv: epoched microwire trace (300-6000 Hz)

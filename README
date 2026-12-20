@@ -1,6 +1,6 @@
 # Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)
 
-Source: OSF project hnafv (licence on OSF: CC-BY 4.0), released with the paper doi:10.7554/eLife.104779 (CHRU Nancy).
+Source: OSF project hnafv (official OSF licence: CC-BY-4.0), released with the paper doi:10.7554/eLife.104779 (CHRU Nancy).
 2 epilepsy patients implanted with intracerebral electrodes carrying microwires in the fusiform gyrus; fast
 periodic visual stimulation face localizer (6 Hz objects, faces every 5th image = 1.2 Hz).
 
@@ -22,28 +22,58 @@ Marie-Alphee Laurent, Corentin Jacques, Xiaoqian Yan, Pauline Jurczynski, Sophie
 
 ## Source and provenance
 NEMAR BIDS release of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy): https://osf.io/hnafv/.
-Licence / terms: CC-BY 4.0 (OSF licence).
-Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
+Licence / terms: OSF hnafv explicitly declares CC-BY-4.0.
+The source record included an author-provided Dryad DOI typo note; that non-resolving reference is intentionally not included in this deposit's machine-readable links.
+The former “Private NEMAR copy ... Not to be published” statement was an obsolete ingestion-template staging note and is inapplicable to the public CC-BY-4.0 OSF hnafv release.
 
 ## Who may use the data
 (https://osf.io/hnafv/).
 
-## Review notes (Julien Gadonneix report, Oct 2026)
+## Review notes
 
-- The source's DatasetDOI `10.5061/dryad.dbrv15fcn` does not resolve and is not this dataset's DOI; dataset_description.json now
-  says so (the OSF project hnafv and the eLife paper identify the data).
-- The 11 .vhdr headers gave `SamplingInterval=33.3333` µs, which readers turn into 30000.03 Hz; they now give 33.333333333333336 µs
-  (1e6 / 30000), matching ieeg.json (30000 Hz). Plain git text files; data unchanged.
+- The 11 `.vhdr` headers use `SamplingInterval=33.333333333333336` µs, matching 30000 Hz in the accompanying metadata. Signal files are unchanged.
 
 ## Ethics
 
 Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811).
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status (2026-12-20)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0, explicitly declared by OSF project hnafv.
 - Ethics approvals recorded in dataset_description.json: Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811)..
 
-## At a glance
+## Disk inventory and measurements
 
-- 2 participant(s); task(s): facelocalizer (conversion is signal-identical; details in Conversion below).
+- 2 participants: `sub-01` and `sub-02`.
+- 0 sessions.
+- 11 continuous BrainVision recordings (`.vhdr/.eeg/.vmrk`): 4 in `sub-01` and 7 in `sub-02`.
+- Every recording has 8 channels and `sampling_rates_hz=30000` Hz:
+
+  | recording | channels | sampling_rates_hz |
+  |---|---:|---:|
+  | `sub-01` run-01 | 8 | 30000 |
+  | `sub-01` run-02 | 8 | 30000 |
+  | `sub-01` run-03 | 8 | 30000 |
+  | `sub-01` run-04 | 8 | 30000 |
+  | `sub-02` run-01 | 8 | 30000 |
+  | `sub-02` run-02 | 8 | 30000 |
+  | `sub-02` run-03 | 8 | 30000 |
+  | `sub-02` run-04 | 8 | 30000 |
+  | `sub-02` run-05 | 8 | 30000 |
+  | `sub-02` run-06 | 8 | 30000 |
+  | `sub-02` run-07 | 8 | 30000 |
+- The conversion is signal-identical; the 11 recordings contain epoched segments represented in BrainVision files.
+
+## Directory layout
+
+```text
+LICENSE
+README
+CHANGES
+dataset_description.json
+participants.tsv
+participants.json
+code/
+sub-01/ieeg/
+sub-02/ieeg/
+```

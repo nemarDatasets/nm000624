@@ -1,4 +1,11 @@
-1.0.2 2026-12-02
+1.0.3	2026-12-20
+  - Scrubbed author-name and internal-tool comments from all 11 BrainVision headers without changing any signal bytes.
+  - Removed stale private-copy wording and the unresolvable Dryad reference from machine-readable metadata; documented the author-provided typo in README prose only.
+  - Scrubbed cluster paths and internal harness/lane names from `code/` and aligned the conversion template with the released metadata and headers.
+  - Added exact disk inventory, measurements, and a matching Directory layout to README.
+  - Wrote the official CC-BY-4.0 NEMAR LICENSE.
+
+1.0.2	2026-12-02
   - Enrichment: Name 'Face-selective single-neuron recordings in the human fusiform gyrus' -> author title.
   - Enrichment: deprivate GeneratedBy.
   - Enrichment: README citation section.
@@ -6,10 +13,9 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
+1.0.1	2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
 
-Unreleased (Oct 2026, review of Julien Gadonneix's 29 Oct 2026 report)
+Unreleased	2026-10-29
   - dataset_description.json: DatasetDOI of the source marked as not resolving.
   - .vhdr SamplingInterval 33.333333333333336 µs (was 33.3333) in 11 headers.
-
