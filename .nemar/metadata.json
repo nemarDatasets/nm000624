@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)",
-  "description": "Microwire recordings from the fusiform gyrus of two epilepsy patients implanted with intracerebral electrodes, collected during a fast periodic visual stimulation face localizer. Objects were presented at 6 Hz with faces appearing every fifth image (1.2 Hz). The data accompany a study relating BOLD fMRI activation and deactivation to increases and decreases in single-neuron responses in human association cortex.",
-  "methods_description": "Blackrock .ns5 recordings were imported into Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, an integer number of 1.2 Hz cycles. Sequences were concatenated within 11 epoched runs with New Segment markers. The data are spike-band voltage traces.",
+  "description": "Microwire recordings from the fusiform gyrus of two epilepsy patients implanted with intracerebral electrodes, collected during a fast periodic visual stimulation face localizer. Objects were presented at 6 Hz with faces appearing every fifth image (1.2 Hz). The data are band-pass filtered (300-6000 Hz) spike-band voltage traces, organized in 11 epoched BrainVision runs and released as a BIDS conversion of the OSF project hnafv.",
+  "methods_description": "Blackrock .ns5 recordings sampled at 30000 Hz with 8 channels were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, covering an integer number of 1.2 Hz cycles. Sequences were concatenated with New Segment markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,10 +46,10 @@
   },
   "keywords": [
     {
-      "term": "intracerebral recording"
+      "term": "intracranial EEG"
     },
     {
-      "term": "microwire"
+      "term": "microwire recordings"
     },
     {
       "term": "fusiform gyrus"
@@ -61,7 +61,12 @@
       "term": "fast periodic visual stimulation"
     },
     {
-      "term": "epilepsy"
+      "term": "single neuron"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -99,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "57001b4581d1c63b03273b3fd7d83da215e87af227402b4ac7cbe79f52b773c3"
+  "source_hash": "4ca036476d24ee56551ebe86a138342b4a6a32e0f4e61c4e5de1919049e293aa"
 }
