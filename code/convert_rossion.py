@@ -12,8 +12,8 @@ import numpy as np, h5py, scipy.io as sio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bv import wtsv, wjson, write_brainvision, signal_test
 
-R = "<PATH_TO_DATA>"
-D = f"{R}/scratch/rossion-fg-microwire"
+R = "."
+D = "scratch/rossion-fg-microwire"
 F = f"{D}/files"; OUT = f"{D}/bids_draft"; TASK = "facelocalizer"
 
 

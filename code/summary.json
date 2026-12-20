@@ -12,6 +12,6 @@
     "epoched"
   ],
   "dropped_work_files": [],
-  "source_draft": "<PATH_TO_DATA>/scratch/bids_draft",
+  "source_draft": "scratch/bids_draft",
   "staged_by": "standard BIDS release staging"
 }
