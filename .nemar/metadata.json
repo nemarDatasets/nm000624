@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)",
-  "description": "Microwire recordings from the fusiform gyrus of two epilepsy patients implanted with intracerebral electrodes, collected during a fast periodic visual stimulation face localizer. Objects were presented at 6 Hz with faces appearing every fifth image (1.2 Hz). The data are band-pass filtered (300-6000 Hz) spike-band voltage traces, organized in 11 epoched BrainVision runs and released as a BIDS conversion of the OSF project hnafv.",
-  "methods_description": "Blackrock .ns5 recordings sampled at 30000 Hz with 8 channels were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, covering an integer number of 1.2 Hz cycles. Sequences were concatenated with New Segment markers.",
+  "description": "Intracerebral microwire recordings from two epilepsy patients implanted with electrodes in the fusiform gyrus, collected during a fast periodic visual stimulation face localizer (6 Hz objects, faces every fifth image at 1.2 Hz). The subset contains 11 spike-band (300-6000 Hz) filtered runs sampled at 30 kHz, supporting analysis of single-neuron responses to faces in human association cortex. It accompanies a study relating BOLD fMRI activation/deactivation to increases and decreases in single neuron responses.",
+  "methods_description": "Blackrock .ns5 recordings were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, an integer number of 1.2 Hz cycles. Runs were converted to epoched BrainVision files with 8 channels at 30000 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,6 +52,9 @@
       "term": "microwire recordings"
     },
     {
+      "term": "single neuron"
+    },
+    {
       "term": "fusiform gyrus"
     },
     {
@@ -59,9 +62,6 @@
     },
     {
       "term": "fast periodic visual stimulation"
-    },
-    {
-      "term": "single neuron"
     },
     {
       "term": "Epilepsy",
@@ -104,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4ca036476d24ee56551ebe86a138342b4a6a32e0f4e61c4e5de1919049e293aa"
+  "source_hash": "93e5d367221f88103b546472585d76726b9c8570d8e94ed7d135b8d6e8c8f168"
 }
