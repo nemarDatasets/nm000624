@@ -1,4 +1,4 @@
-# Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)
+# A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)
 
 Source: OSF project hnafv (official OSF licence: CC-BY-4.0), released with the paper doi:10.7554/eLife.104779 (CHRU Nancy).
 2 epilepsy patients implanted with intracerebral electrodes carrying microwires in the fusiform gyrus; fast
@@ -18,7 +18,7 @@ The 2 participants are from the CHRU Nancy cohort; the macro-contact Nancy rows 
 
 ## Citation and contact
 
-Marie-Alphee Laurent, Corentin Jacques, Xiaoqian Yan, Pauline Jurczynski, Sophie Colnat-Coulbois, Louis Maillard, Steven Le Cam, Radu Ranta, Benoit R. Cottereau, Laurent Koessler, Jacques Jonas, Bruno Rossion. "Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)". https://osf.io/hnafv/. This deposit is a signal-identical BIDS conversion of that release.
+Marie-Alphee Laurent, Corentin Jacques, Xiaoqian Yan, Pauline Jurczynski, Sophie Colnat-Coulbois, Louis Maillard, Steven Le Cam, Radu Ranta, Benoit R. Cottereau, Laurent Koessler, Jacques Jonas, Bruno Rossion. "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)". https://osf.io/hnafv/. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and provenance
 NEMAR BIDS release of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy): https://osf.io/hnafv/.

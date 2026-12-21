@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+	- Aligned dataset Name and README H1 with upstream OSF hnafv title (microwire face localizer subset) and stripped BrainVision .vhdr [Comment] sections.
+
 1.0.3	2026-12-20
   - Scrubbed author-name and internal-tool comments from all 11 BrainVision headers without changing any signal bytes.
   - Removed stale private-copy wording and the unresolvable Dryad reference from machine-readable metadata; documented the author-provided typo in README prose only.

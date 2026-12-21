@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)",
+  "title": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)",
   "description": "Microwire recordings from the fusiform gyrus of two epilepsy patients implanted with intracerebral electrodes, collected during a fast periodic visual stimulation face localizer. Objects were presented at 6 Hz with faces appearing every fifth image (1.2 Hz). The data are band-pass filtered (300-6000 Hz) spike-band voltage traces, organized in 11 epoched BrainVision runs and released as a BIDS conversion of the OSF project hnafv.",
   "methods_description": "Blackrock .ns5 recordings sampled at 30000 Hz with 8 channels were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, covering an integer number of 1.2 Hz cycles. Sequences were concatenated with New Segment markers.",
   "license": "CC-BY-4.0",

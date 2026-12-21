@@ -1,5 +1,4 @@
 Brain Vision Data Exchange Header File Version 1.0
-; BIDS-iEEG BrainVision header
 
 [Common Infos]
 Codepage=UTF-8
@@ -23,6 +22,3 @@ Ch5=mF5,,1,uV
 Ch6=mF6,,1,uV
 Ch7=mF7,,1,uV
 Ch8=mF8,,1,uV
-
-[Comment]
-OSF project hnafv: epoched microwire trace (300-6000 Hz)

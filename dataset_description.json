@@ -1,5 +1,5 @@
 {
-  "Name": "Microwire face localizer in the human fusiform gyrus (Laurent et al. 2025, eLife; OSF hnafv)",
+  "Name": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -35,7 +35,7 @@
     }
   ],
   "Acknowledgements": "OSF project hnafv, data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy).",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "Ethics board: Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811)."
   ]
