@@ -1,79 +1,80 @@
 # A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)
 
-Source: OSF project hnafv (official OSF licence: CC-BY-4.0), released with the paper doi:10.7554/eLife.104779 (CHRU Nancy).
-2 epilepsy patients implanted with intracerebral electrodes carrying microwires in the fusiform gyrus; fast
-periodic visual stimulation face localizer (6 Hz objects, faces every 5th image = 1.2 Hz).
+This is a derivative (preprocessed) intracranial dataset: the original authors band-pass filtered and segmented the signals before release.
+It holds microwire recordings from 2 epilepsy patients (CHRU Nancy) with intracerebral electrodes in the fusiform gyrus,
+recorded during a fast periodic visual stimulation face localizer (6 Hz objects, a face every 5th image = 1.2 Hz).
 
-Preprocessing by the authors (release README): Blackrock .ns5 imported in Letswave 6, band-pass 300-6000 Hz, each
-stimulation sequence cut from 2 s after its onset to ~65 s (integer number of 1.2 Hz cycles). No other transform.
-These are spike-band voltage traces (symmetric, zero-mean), not envelopes. Units are not stated; written as uV.
-Each source run file -> one epoched run here (11 runs), sequences concatenated with New Segment markers.
-Letswave events (if any) are listed in events.tsv. The fMRI part of the release is not included.
+## Source
 
-Total time 0.402 h.
+- Dataset record: OSF project hnafv, https://osf.io/hnafv/, declared there as CC-BY-4.0. OSF projects carry no version number, so `SourceDatasets` gives the project's last-modified date, 2025-04-04.
+- Paper: Laurent M.-A. et al. (2025), eLife, https://doi.org/10.7554/eLife.104779.
+- The dataset DOI written in the source release's own metadata did not resolve when checked on 2026-12-25, so it is not repeated here. The OSF URL is the reference.
 
-## Person overlap note
-The 2 participants are from the CHRU Nancy cohort; the macro-contact Nancy rows nm000403/nm000475/nm000487 may contain the same 2 patients, but identifiers are not comparable. Do not pool subject counts without checking.
+## Scope
 
+- Converted: all 11 face-localizer microwire runs of the release, 4 from `sub-01` and 7 from `sub-02`. Total 0.402 h.
+- Not converted: the fMRI and anatomical MRI part of the release, and the original Letswave files.
 
-## Citation and contact
+## Processing before release
 
-Marie-Alphee Laurent, Corentin Jacques, Xiaoqian Yan, Pauline Jurczynski, Sophie Colnat-Coulbois, Louis Maillard, Steven Le Cam, Radu Ranta, Benoit R. Cottereau, Laurent Koessler, Jacques Jonas, Bruno Rossion. "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)". https://osf.io/hnafv/. This deposit is a signal-identical BIDS conversion of that release.
+The authors imported the Blackrock .ns5 files in Letswave 6, band-pass filtered them at 300-6000 Hz, and cut each
+stimulation sequence from 2 s after its onset to about 65 s, a whole number of 1.2 Hz cycles. The deposited sampling rate is
+30000 Hz; the release does not state a separate acquisition rate or any resampling.
 
-## Source and provenance
-NEMAR BIDS release of OSF project hnafv (https://osf.io/hnafv/), data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy): https://osf.io/hnafv/.
-Licence / terms: OSF hnafv explicitly declares CC-BY-4.0.
-The source record included an author-provided Dryad DOI typo note; that non-resolving reference is intentionally not included in this deposit's machine-readable links.
-The former “Private NEMAR copy ... Not to be published” statement was an obsolete ingestion-template staging note and is inapplicable to the public CC-BY-4.0 OSF hnafv release.
+## Conversion
 
-## Who may use the data
-(https://osf.io/hnafv/).
+Each source run became one BrainVision run with 2 sequence segments joined end to end, with a New Segment marker at each start.
+Samples are stored as 32-bit floats with no further filtering, re-referencing or resampling. The release does not state units; uV is assumed.
+`events.tsv` lists the segments and the trigger codes from the Letswave headers. The release does not define those codes.
+No contact coordinates are released.
 
-## Review notes
+## Recordings
 
-- The 11 `.vhdr` headers use `SamplingInterval=33.333333333333336` µs, matching 30000 Hz in the accompanying metadata. Signal files are unchanged.
+- 2 participants, 0 sessions, 11 recordings.
+
+| recording | channels | sampling rate (Hz) |
+|---|---:|---:|
+| `sub-01` run-01 | 8 | 30000 |
+| `sub-01` run-02 | 8 | 30000 |
+| `sub-01` run-03 | 8 | 30000 |
+| `sub-01` run-04 | 8 | 30000 |
+| `sub-02` run-01 | 8 | 30000 |
+| `sub-02` run-02 | 8 | 30000 |
+| `sub-02` run-03 | 8 | 30000 |
+| `sub-02` run-04 | 8 | 30000 |
+| `sub-02` run-05 | 8 | 30000 |
+| `sub-02` run-06 | 8 | 30000 |
+| `sub-02` run-07 | 8 | 30000 |
+
+## Participant overlap
+
+Other intracranial datasets from the same hospital may include the same 2 patients. The labels are not comparable, so do not add subject counts together.
 
 ## Ethics
 
-Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811).
+Quoted from the Methods of the paper: "The participants gave written informed consent to participate in the study (REUNIE, 2015-A01951-48), which was approved by a national ethical committee (CPP Est III, N°16.02.01)."
 
-## Licence and ethics status (2026-12-20)
+## Licence
 
-- Licence recorded for this deposit: CC-BY-4.0, explicitly declared by OSF project hnafv.
-- Ethics approvals recorded in dataset_description.json: Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811)..
-
-## Disk inventory and measurements
-
-- 2 participants: `sub-01` and `sub-02`.
-- 0 sessions.
-- 11 continuous BrainVision recordings (`.vhdr/.eeg/.vmrk`): 4 in `sub-01` and 7 in `sub-02`.
-- Every recording has 8 channels and `sampling_rates_hz=30000` Hz:
-
-  | recording | channels | sampling_rates_hz |
-  |---|---:|---:|
-  | `sub-01` run-01 | 8 | 30000 |
-  | `sub-01` run-02 | 8 | 30000 |
-  | `sub-01` run-03 | 8 | 30000 |
-  | `sub-01` run-04 | 8 | 30000 |
-  | `sub-02` run-01 | 8 | 30000 |
-  | `sub-02` run-02 | 8 | 30000 |
-  | `sub-02` run-03 | 8 | 30000 |
-  | `sub-02` run-04 | 8 | 30000 |
-  | `sub-02` run-05 | 8 | 30000 |
-  | `sub-02` run-06 | 8 | 30000 |
-  | `sub-02` run-07 | 8 | 30000 |
-- The conversion is signal-identical; the 11 recordings contain epoched segments represented in BrainVision files.
+CC-BY-4.0, as declared by the OSF project. Anyone may reuse the data under those terms with attribution.
+Early versions of this deposit carried an access note calling it a private copy that was not to be published. The note came from
+the text used while the deposit was a private draft. It did not come from the authors or the OSF project, and it no longer applies.
 
 ## Directory layout
 
 ```text
+.gitattributes
+CHANGES
 LICENSE
 README
-CHANGES
 dataset_description.json
 participants.tsv
 participants.json
+task-facelocalizer_events.json
 code/
+derivatives/neuralreport/
 sub-01/ieeg/
 sub-02/ieeg/
 ```
+
+`derivatives/neuralreport/` holds an automated metadata and timing report. It does not assess stimulus responses.

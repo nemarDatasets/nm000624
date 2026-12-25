@@ -5,7 +5,7 @@
   "description": "Intracerebral microwire recordings from two epilepsy patients implanted with electrodes in the fusiform gyrus, collected during a fast periodic visual stimulation face localizer (6 Hz objects, faces every fifth image at 1.2 Hz). The subset contains 11 spike-band (300-6000 Hz) filtered runs sampled at 30 kHz, supporting analysis of single-neuron responses to faces in human association cortex. It accompanies a study relating BOLD fMRI activation/deactivation to increases and decreases in single neuron responses.",
   "methods_description": "Blackrock .ns5 recordings were imported in Letswave 6 and band-pass filtered at 300-6000 Hz. Each stimulation sequence was cut from 2 s after onset to about 65 s, an integer number of 1.2 Hz cycles. Runs were converted to epoched BrainVision files with 8 channels at 30000 Hz.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Marie-Alphee Laurent": {
       "orcid": "0000-0001-6585-7257",

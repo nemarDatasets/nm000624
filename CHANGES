@@ -1,3 +1,9 @@
+1.0.5	2026-12-25
+	- Set DatasetType to derivative, because the authors filtered and segmented the signals before release.
+	- Replaced the ethics text with an exact quote from the paper.
+	- Rewrote README: source, scope, processing, and the meaning of the former private-copy note.
+	- Added event column descriptions, complete participants.json, .gitattributes and an automated metadata and timing report.
+
 1.0.4	2026-12-21
 	- Aligned dataset Name and README H1 with upstream OSF hnafv title (microwire face localizer subset) and stripped BrainVision .vhdr [Comment] sections.
 

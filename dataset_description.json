@@ -1,7 +1,7 @@
 {
   "Name": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Marie-Alphee Laurent",
@@ -25,18 +25,22 @@
   "SourceDatasets": [
     {
       "URL": "https://osf.io/hnafv/",
-      "Version": "current"
+      "Version": "2025-04-04"
     }
   ],
   "GeneratedBy": [
+    {
+      "Name": "Letswave 6",
+      "Description": "Processing by the original authors: Blackrock .ns5 import, 300-6000 Hz band-pass filter, segmentation of each stimulation sequence"
+    },
     {
       "Name": "convert_rossion.py",
       "Description": "Letswave .mat/.lw6 to epoched BrainVision conversion"
     }
   ],
   "Acknowledgements": "OSF project hnafv, data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy).",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "EthicsApprovals": [
-    "Ethics board: Comité de Protection des Personnes (CPP) Est III (N°16.02.01; REUNIE, 2015-A01951-48); written informed consent (Laurent et al. 2025, eLife, doi:10.7554/eLife.104779, PMC12342811)."
+    "The participants gave written informed consent to participate in the study (REUNIE, 2015-A01951-48), which was approved by a national ethical committee (CPP Est III, N°16.02.01)."
   ]
 }

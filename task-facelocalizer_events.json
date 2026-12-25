@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "Description": "Onset from the start of the concatenated recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the row; 0 for a point event",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "'sequence' marks one stimulation sequence segment. 'event:<code>' is a trigger code copied from the Letswave header; the source release does not define the codes."
+  },
+  "sample": {
+    "Description": "Zero-based sample index of the onset in the concatenated recording"
+  },
+  "sequence": {
+    "Description": "One-based index of the stimulation sequence segment in the run"
+  },
+  "source_xstart_s": {
+    "Description": "Start time of the segment relative to the stimulation sequence onset, from the Letswave header; n/a for point events",
+    "Units": "s"
+  }
+}
