@@ -13,20 +13,29 @@ recorded during a fast periodic visual stimulation face localizer (6 Hz objects,
 ## Scope
 
 - Converted: all 11 face-localizer microwire runs of the release, 4 from `sub-01` and 7 from `sub-02`. Total 0.402 h.
-- Not converted: the fMRI and anatomical MRI part of the release, and the original Letswave files.
+- Not converted: the fMRI and anatomical MRI part of the release. The original Letswave `.mat`/`.lw6` files are not shipped here.
 
 ## Processing before release
 
 The authors imported the Blackrock .ns5 files in Letswave 6, band-pass filtered them at 300-6000 Hz, and cut each
-stimulation sequence from 2 s after its onset to about 65 s, a whole number of 1.2 Hz cycles. The deposited sampling rate is
-30000 Hz; the release does not state a separate acquisition rate or any resampling.
+stimulation sequence from 2 s after its onset, a whole number of 1.2 Hz cycles; each deposited segment lasts 65.83 s.
+The paper gives a 30 kHz acquisition rate and a 0.3-7500 Hz band-pass at recording (Blackrock Microsystems amplifier).
+The deposited sampling rate is also 30000 Hz.
 
 ## Conversion
 
 Each source run became one BrainVision run with 2 sequence segments joined end to end, with a New Segment marker at each start.
-Samples are stored as 32-bit floats with no further filtering, re-referencing or resampling. The release does not state units; uV is assumed.
+Samples are stored as 32-bit floats with no further filtering, re-referencing or resampling. No scaling was applied.
 `events.tsv` lists the segments and the trigger codes from the Letswave headers. The release does not define those codes.
 No contact coordinates are released.
+
+## Signal units
+
+The source README, the Letswave headers and the paper do not state the unit of the deposited values, so the unit is `n/a` in
+every `channels.tsv` and BrainVision header. The numbers are exactly those in the source files. As a guide only: in the first
+sequence of run-01 of each participant, the channel standard deviations lie between 5.8 and 9.5. Confirm the scale with the
+authors before using absolute amplitudes. Versions up to 1.0.5 labelled the values uV, which was an assumption.
+Some readers treat channels without a voltage unit as miscellaneous; `channels.tsv` gives their type as `SEEG`.
 
 ## Recordings
 

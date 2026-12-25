@@ -14,11 +14,11 @@ BinaryFormat=IEEE_FLOAT_32
 
 [Channel Infos]
 ; Ch<n>=<Name>,<Reference>,<Resolution>,<Unit>
-Ch1=mF'1,,1,uV
-Ch2=mF'2,,1,uV
-Ch3=mF'3,,1,uV
-Ch4=mF'4,,1,uV
-Ch5=mF'5,,1,uV
-Ch6=mF'6,,1,uV
-Ch7=mF'7,,1,uV
-Ch8=mF'8,,1,uV
+Ch1=mF'1,,1,n/a
+Ch2=mF'2,,1,n/a
+Ch3=mF'3,,1,n/a
+Ch4=mF'4,,1,n/a
+Ch5=mF'5,,1,n/a
+Ch6=mF'6,,1,n/a
+Ch7=mF'7,,1,n/a
+Ch8=mF'8,,1,n/a

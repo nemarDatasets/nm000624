@@ -39,7 +39,7 @@
     }
   ],
   "Acknowledgements": "OSF project hnafv, data of Laurent M.-A. et al. (2025) 'A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex', eLife, doi:10.7554/eLife.104779 (CHRU Nancy).",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
     "The participants gave written informed consent to participate in the study (REUNIE, 2015-A01951-48), which was approved by a national ethical committee (CPP Est III, N°16.02.01)."
   ]

@@ -78,12 +78,12 @@ def main():
         data = np.ascontiguousarray(np.concatenate([x[:, :, e].T for e in range(nep)], axis=1)).astype(np.float64)
         d = f"{OUT}/{sub}/ieeg"; os.makedirs(d, exist_ok=True)
         names = [l.replace(" ", "") or f"ch{i + 1}" for i, l in enumerate(h["labels"])]
-        back = write_brainvision(d, base + "_ieeg", data, fs, names, nt, nep, unit="uV",
+        back = write_brainvision(d, base + "_ieeg", data, fs, names, nt, nep, unit="n/a",
                                  comment=f"OSF project hnafv: epoched microwire trace (300-6000 Hz), {nep} sequences of {nt} samples", tool="bids-brainvision")
         rt = float(np.max(np.abs(back - data.astype(np.float32))))
         del back
         wtsv(f"{d}/{base}_channels.tsv", ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "group", "status", "description"],
-             [[n, "SEEG", "uV", 300, 6000, fs, "microwire", "good", "microwire contact (Letswave label); units assumed uV (Blackrock export), not stated"] for n in names])
+             [[n, "SEEG", "n/a", 300, 6000, fs, "microwire", "good", "microwire contact (Letswave label); the source release does not state units"] for n in names])
         if not os.path.exists(f"{d}/{sub}_electrodes.tsv"):
             wtsv(f"{d}/{sub}_electrodes.tsv", ["name", "x", "y", "z", "size", "group"], [[n, "n/a", "n/a", "n/a", "n/a", "microwire"] for n in names])
             wjson(f"{d}/{sub}_coordsystem.json", {"iEEGCoordinateSystem": "Other", "iEEGCoordinateUnits": "n/a",
@@ -99,10 +99,10 @@ def main():
         wjson(f"{d}/{base}_ieeg.json", {
             "TaskName": TASK, "TaskDescription": "Fast periodic visual stimulation face localizer: images of objects at 6 Hz with faces every 5th image (1.2 Hz), ~70-s sequences (Laurent et al. 2025).",
             "Instructions": "n/a (see paper)", "SamplingFrequency": fs, "PowerLineFrequency": 50,
-            "SoftwareFilters": {"bandpass": {"low_hz": 300, "high_hz": 6000}}, "HardwareFilters": "n/a",
+            "SoftwareFilters": {"bandpass": {"low_hz": 300, "high_hz": 6000}}, "Manufacturer": "Blackrock Microsystems", "HardwareFilters": {"bandpass": {"low_hz": 0.3, "high_hz": 7500}},
             "RecordingType": "epoched", "EpochLength": nt / fs, "RecordingDuration": data.shape[1] / fs,
             "SEEGChannelCount": nch, "ECOGChannelCount": 0, "EEGChannelCount": 0, "EOGChannelCount": 0, "ECGChannelCount": 0, "EMGChannelCount": 0,
-            "MiscChannelCount": 0, "TriggerChannelCount": 0, "iEEGReference": "n/a (as exported from Blackrock .ns5 by the authors)", "iEEGGround": "n/a",
+            "MiscChannelCount": 0, "TriggerChannelCount": 0, "iEEGReference": "Each electrode carries 8 recording microwires and one reference microwire (paper Methods); the release does not state the reference of the deposited signals", "iEEGGround": "n/a",
             "iEEGPlacementScheme": "microwires/micro-contacts in the fusiform gyrus (lateral or medial FG)", "ElectricalStimulation": False,
             "SubjectArtefactDescription": f"{nep} sequence segments (from 2 s after sequence onset, ~{nt / fs:.1f} s each) concatenated; New Segment marker per segment."})
         st = signal_test(data[:, :200000], fs)
@@ -130,7 +130,7 @@ periodic visual stimulation face localizer (6 Hz objects, faces every 5th image 
 
 Preprocessing by the authors (release README): Blackrock .ns5 imported in Letswave 6, band-pass 300-6000 Hz, each
 stimulation sequence cut from 2 s after its onset to ~65 s (integer number of 1.2 Hz cycles). No other transform.
-These are spike-band voltage traces (symmetric, zero-mean), not envelopes. Units are not stated; written as uV.
+These are spike-band voltage traces (symmetric, zero-mean), not envelopes. Units are not stated; written as n/a.
 Each source run file -> one epoched run here ({len(rep['runs'])} runs), sequences concatenated with New Segment markers.
 Letswave events (if any) are listed in events.tsv. The fMRI part of the release is not included.
 

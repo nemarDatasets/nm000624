@@ -14,4 +14,4 @@ The released dataset files, not a re-run, are the reference. The root README and
 
 Third-party Python packages imported (not shipped): `h5py`, `numpy`, `scipy`. Every other import resolves to the Python standard library or to a file in this `code/` folder.
 
-`PATHS.md` lists the portable placeholders used by the conversion script.
+`PATHS.md` lists the relative paths used by the conversion script.

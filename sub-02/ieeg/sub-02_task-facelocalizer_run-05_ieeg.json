@@ -10,7 +10,12 @@
       "high_hz": 6000
     }
   },
-  "HardwareFilters": "n/a",
+  "HardwareFilters": {
+    "bandpass": {
+      "low_hz": 0.3,
+      "high_hz": 7500
+    }
+  },
   "RecordingType": "epoched",
   "EpochLength": 65.8333,
   "RecordingDuration": 131.6666,
@@ -22,9 +27,10 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "iEEGReference": "n/a (as exported from Blackrock .ns5 by the authors)",
+  "iEEGReference": "Each electrode carries 8 recording microwires and one reference microwire (paper Methods); the release does not state the reference of the deposited signals",
   "iEEGGround": "n/a",
   "iEEGPlacementScheme": "microwires/micro-contacts in the fusiform gyrus (lateral or medial FG)",
   "ElectricalStimulation": false,
-  "SubjectArtefactDescription": "2 sequence segments (from 2 s after sequence onset, ~65.8 s each) concatenated; New Segment marker per segment."
+  "SubjectArtefactDescription": "2 sequence segments (from 2 s after sequence onset, ~65.8 s each) concatenated; New Segment marker per segment.",
+  "Manufacturer": "Blackrock Microsystems"
 }

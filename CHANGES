@@ -1,3 +1,8 @@
+1.0.6	2026-12-25
+	- Set the signal unit to n/a in all 11 BrainVision headers and all 11 channels.tsv files; the earlier uV label was an assumption that the source does not support. No signal value changed.
+	- Added the recording filter, amplifier manufacturer and reference microwire information given in the paper Methods to the iEEG sidecars and README.
+	- Corrected the README scope wording and the path list in code/.
+
 1.0.5	2026-12-25
 	- Set Name to the exact title of the OSF project; the microwire-only scope is stated in README.
 	- Set DatasetType to derivative, because the authors filtered and segmented the signals before release.
