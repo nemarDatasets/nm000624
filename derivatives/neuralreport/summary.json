@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-25T15:10:00+00:00",
   "dataset_id": "nm000624",
-  "dataset_title": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)",
+  "dataset_title": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex",
   "modality": "ieeg",
   "wrapper_class": "NemarBidsIeeg",
   "tier": "light",

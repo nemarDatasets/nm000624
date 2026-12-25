@@ -1,4 +1,4 @@
-# A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)
+# A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex
 
 This is a derivative (preprocessed) intracranial dataset: the original authors band-pass filtered and segmented the signals before release.
 It holds microwire recordings from 2 epilepsy patients (CHRU Nancy) with intracerebral electrodes in the fusiform gyrus,

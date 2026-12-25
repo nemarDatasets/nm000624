@@ -114,7 +114,7 @@ def main():
     wjson(f"{OUT}/participants.json", {"age": {"Description": "age (years), as released"}, "sex": {"Description": "sex as released"},
           "handedness": {"Description": "handedness as released"}, "micro_location": {"Description": "hemisphere of the microelectrode (l/r), as released"}})
     wjson(f"{OUT}/dataset_description.json", {
-        "Name": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)",
+        "Name": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex",
         "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "CC-BY-4.0",
         "Authors": ["Marie-Alphee Laurent", "Corentin Jacques", "Xiaoqian Yan", "Pauline Jurczynski", "Sophie Colnat-Coulbois", "Louis Maillard", "Steven Le Cam", "Radu Ranta", "Benoit R. Cottereau", "Laurent Koessler", "Jacques Jonas", "Bruno Rossion"],
         "HowToAcknowledge": "Cite Laurent M.-A. et al. (2025) A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex, eLife, doi:10.7554/eLife.104779, and the OSF project https://osf.io/hnafv/.",
@@ -122,7 +122,7 @@ def main():
         "SourceDatasets": [{"URL": "https://osf.io/hnafv/", "Version": "2025-04-04"}],
         "GeneratedBy": [{"Name": "convert_rossion.py", "Description": "Letswave .mat/.lw6 to epoched BrainVision conversion"}]})
     file_h = sum(r["file_s"] for r in rep["runs"]) / 3600
-    open(f"{OUT}/README", "w").write(f"""# A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)
+    open(f"{OUT}/README", "w").write(f"""# A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex
 
 Source: OSF project hnafv (licence on OSF: CC-BY 4.0), released with the paper doi:10.7554/eLife.104779 (CHRU Nancy).
 {len(subs)} epilepsy patients implanted with intracerebral electrodes carrying microwires in the fusiform gyrus; fast

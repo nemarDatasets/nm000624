@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex (microwire face localizer subset)`.
+Automated signal quality and feasibility summary for `A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG

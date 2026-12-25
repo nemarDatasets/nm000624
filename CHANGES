@@ -1,4 +1,5 @@
 1.0.5	2026-12-25
+	- Set Name to the exact title of the OSF project; the microwire-only scope is stated in README.
 	- Set DatasetType to derivative, because the authors filtered and segmented the signals before release.
 	- Replaced the ethics text with an exact quote from the paper.
 	- Rewrote README: source, scope, processing, and the meaning of the former private-copy note.
