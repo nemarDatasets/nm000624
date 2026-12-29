@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A tight relationship between BOLD fMRI activation/deactivation and increase/decrease in single neuron responses in human association cortex",
-  "description": "Derivative intracranial dataset of microwire recordings from two epilepsy patients with intracerebral electrodes in the fusiform gyrus. Signals were recorded during a fast periodic visual stimulation face localizer (6 Hz objects, a face every 5th image at 1.2 Hz). The original authors band-pass filtered and segmented the data, which accompany a study relating BOLD fMRI activation/deactivation to increases/decreases in single neuron responses in human association cortex.",
-  "methods_description": "Microwire recordings were acquired at 30 kHz with a Blackrock Microsystems amplifier (0.3-7500 Hz band-pass at recording). The original authors imported the .ns5 files in Letswave 6, band-pass filtered them at 300-6000 Hz, and segmented each stimulation sequence into 65.83 s segments. The segments were converted to BrainVision format with 32-bit float samples and no further filtering or resampling.",
+  "description": "Intracranial microwire recordings from two epilepsy patients with intracerebral electrodes in the fusiform gyrus, collected during a fast periodic visual stimulation face localizer (6 Hz objects, with a face every fifth image at 1.2 Hz). The derivative dataset contains band-pass filtered (300-6000 Hz) and segmented signals converted to BrainVision format. It accompanies a study relating BOLD fMRI activation and deactivation to increases and decreases in single neuron responses in human association cortex.",
+  "methods_description": "Microwire recordings were acquired with a Blackrock Microsystems amplifier at 30 kHz. The original authors imported the files into Letswave 6, band-pass filtered them at 300-6000 Hz, and segmented each stimulation sequence starting 2 s after its onset (65.83 s per segment). Segments were then converted to epoched BrainVision files stored as 32-bit floats.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -49,22 +49,24 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "microwire recordings"
+      "term": "single neuron recording"
     },
     {
-      "term": "single neuron"
-    },
-    {
-      "term": "fast periodic visual stimulation"
-    },
-    {
-      "term": "face localizer"
+      "term": "microwire"
     },
     {
       "term": "fusiform gyrus"
     },
     {
-      "term": "epilepsy"
+      "term": "face perception"
+    },
+    {
+      "term": "fast periodic visual stimulation"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -90,7 +92,7 @@
     "ieeg"
   ],
   "sizes": [
-    "1.29 GB (23 files)"
+    "1.29 GB (12 files)"
   ],
   "formats": [
     ".eeg",
@@ -103,5 +105,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2e42880d054354fadb216ce7ebea95d0b9c1a23c826e44c8067ca768b503171e"
+  "source_hash": "54d36aea29e2cdba7363ec186d9be6fc296dbfc97c2750a707b6c0753b8910de"
 }
